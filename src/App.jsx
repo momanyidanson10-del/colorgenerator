@@ -20,6 +20,12 @@ const App = () => {
   
   return (
     <main>
+      <div className='app-header'>
+        <h1>Color Palette Generator</h1>
+        <p className='app-description'>
+          Select a color or enter a hex code to generate a beautiful color palette with various shades and tints. Click on any color to copy its hex value to your clipboard.
+        </p>
+      </div>
       <Form addColor={addColor} />
       <ColorList colors={colors} />
       <ToastContainer position='top-center' />
